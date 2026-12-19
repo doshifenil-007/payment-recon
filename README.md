@@ -5,7 +5,7 @@ Idempotent payment-webhook processing with a PostgreSQL-backed event log, retrie
 ## Quick start
 Demo Access (Read-Only)
 Use the following credentials to explore the application with restricted, read-only access:
-- Email: viewviewer@demo.com
+- Email: viewer@demo.com
 - Password: Viewer@12345
 - Access Level: Viewer
 This demo account provides limited access to the application's dashboard and available data. Core operational features, administrative controls, and database-modifying operations are intentionally restricted to maintain system security and data integrity.
