@@ -3,6 +3,14 @@
 Idempotent payment-webhook processing with a PostgreSQL-backed event log, retries with backoff, an admin force-retry, an audit trail, and live updates over Server-Sent Events.
 
 ## Quick start
+Demo Access (Read-Only)
+Use the following credentials to explore the application with restricted, read-only access:
+- Email: viewviewer@demo.com
+- Password: Viewer@12345
+- Access Level: Viewer
+This demo account provides limited access to the application's dashboard and available data. Core operational features, administrative controls, and database-modifying operations are intentionally restricted to maintain system security and data integrity.
+
+The application's full functionality extends beyond what is accessible through this demo account. Advanced features are available to authorized users with appropriate role-based permissions.
 
 Requirements: Node.js 20+, PostgreSQL 16+ (or `docker compose up -d postgres`).
 
